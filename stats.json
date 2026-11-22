@@ -1,12 +1,12 @@
 {
-  "totalSolved": 77,
-  "currentStreak": 8,
+  "totalSolved": 78,
+  "currentStreak": 1,
   "maxStreak": 15,
-  "lastSyncDate": "2026-09-15",
+  "lastSyncDate": "2026-11-22",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 20,
-    "medium": 47,
+    "medium": 48,
     "hard": 9,
     "basic": 1
   },
@@ -87,7 +87,8 @@
     "GeeksForGeeks_Max_Product_Subsequence_of_Size_K": true,
     "GeeksForGeeks_Party_in_Town": true,
     "GeeksForGeeks_Shortest_Safe_Route_in_Grid": true,
-    "GeeksForGeeks_Visit_Leaves_with_Budget": true
+    "GeeksForGeeks_Visit_Leaves_with_Budget": true,
+    "GeeksForGeeks_Longest_Subarray_Sum_Divisible_by_K": true
   },
   "activityHistory": {
     "2026-07-05": 2,
@@ -121,9 +122,10 @@
     "2026-09-12": 1,
     "2026-09-13": 1,
     "2026-09-14": 1,
-    "2026-09-15": 1
+    "2026-09-15": 1,
+    "2026-11-22": 1
   },
   "todayProblems": [
-    "Visit Leaves with Budget"
+    "Longest Subarray Sum Divisible by K"
   ]
 }

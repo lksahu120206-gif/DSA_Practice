@@ -77,3 +77,4 @@
 | 75 | [Party in Town](./GeeksForGeeks/Medium/Party%20in%20Town) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/party-in-town3951/1) | Medium | 13 Sept 2026 | 08:25 pm |
 | 76 | [Shortest Safe Route in Grid](./GeeksForGeeks/Medium/Shortest%20Safe%20Route%20in%20Grid) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/find-shortest-safe-route-in-a-matrix/1) | Medium | 14 Sept 2026 | 08:20 pm |
 | 77 | [Visit Leaves with Budget](./GeeksForGeeks/Easy/Visit%20Leaves%20with%20Budget) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/leaf-under-budget/1) | Easy | 15 Sept 2026 | 11:00 pm |
+| 78 | [Longest Subarray Sum Divisible by K](./GeeksForGeeks/Medium/Longest%20Subarray%20Sum%20Divisible%20by%20K) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/longest-subarray-with-sum-divisible-by-k1259/1) | Medium | 22 Nov 2026 | 08:28 pm |
