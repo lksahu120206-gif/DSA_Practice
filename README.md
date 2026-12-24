@@ -78,3 +78,4 @@
 | 76 | [Shortest Safe Route in Grid](./GeeksForGeeks/Medium/Shortest%20Safe%20Route%20in%20Grid) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/find-shortest-safe-route-in-a-matrix/1) | Medium | 14 Sept 2026 | 08:20 pm |
 | 77 | [Visit Leaves with Budget](./GeeksForGeeks/Easy/Visit%20Leaves%20with%20Budget) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/leaf-under-budget/1) | Easy | 15 Sept 2026 | 11:00 pm |
 | 78 | [Longest Subarray Sum Divisible by K](./GeeksForGeeks/Medium/Longest%20Subarray%20Sum%20Divisible%20by%20K) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/longest-subarray-with-sum-divisible-by-k1259/1) | Medium | 22 Nov 2026 | 08:28 pm |
+| 79 | [677A - Vanya and Fence](./Codeforces/basic/677A%20-%20Vanya%20and%20Fence) | [Codeforces](https://codeforces.com/problemset/problem/677/A) | basic | 24 Dec 2026 | 08:19 pm |

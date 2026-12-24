@@ -1,0 +1,18 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main(){
+    int n,hfen,hfri;
+    cin>>n>>hfen;
+    int w=0;
+    while(n){
+        cin>>hfri;
+        if(hfen>=hfri)
+        w++;
+        else
+        w+=2;
+        n--;
+    }
+    cout<<w;
+    return 0;
+}
