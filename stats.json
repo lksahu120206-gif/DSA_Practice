@@ -1,14 +1,14 @@
 {
-  "totalSolved": 80,
+  "totalSolved": 81,
   "currentStreak": 1,
   "maxStreak": 15,
   "lastSyncDate": "2026-12-27",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 20,
     "medium": 48,
     "hard": 9,
-    "basic": 3
+    "basic": 4
   },
   "syncedProblems": {
     "GeeksForGeeks_Root_to_Leaf_Paths": true,
@@ -90,7 +90,8 @@
     "GeeksForGeeks_Visit_Leaves_with_Budget": true,
     "GeeksForGeeks_Longest_Subarray_Sum_Divisible_by_K": true,
     "Codeforces_677A_-_Vanya_and_Fence": true,
-    "GeeksForGeeks_Array_End_Insert": true
+    "GeeksForGeeks_Array_End_Insert": true,
+    "GeeksForGeeks_Array_Insert_at_Index": true
   },
   "activityHistory": {
     "2026-07-05": 2,
@@ -127,9 +128,10 @@
     "2026-09-15": 1,
     "2026-11-22": 1,
     "2026-12-24": 1,
-    "2026-12-27": 1
+    "2026-12-27": 2
   },
   "todayProblems": [
-    "Array End Insert"
+    "Array End Insert",
+    "Array Insert at Index"
   ]
 }
