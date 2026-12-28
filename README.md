@@ -81,3 +81,4 @@
 | 79 | [677A - Vanya and Fence](./Codeforces/basic/677A%20-%20Vanya%20and%20Fence) | [Codeforces](https://codeforces.com/problemset/problem/677/A) | basic | 24 Dec 2026 | 08:19 pm |
 | 80 | [Array End Insert](./GeeksForGeeks/Basic/Array%20End%20Insert) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/array-insert-at-end/1) | Basic | 27 Dec 2026 | 02:33 pm |
 | 81 | [Array Insert at Index](./GeeksForGeeks/Basic/Array%20Insert%20at%20Index) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/array-insert-at-index/1) | Basic | 27 Dec 2026 | 02:35 pm |
+| 82 | [2285A - Composite Permutation](./Codeforces/basic/2285A%20-%20Composite%20Permutation) | [Codeforces](https://codeforces.com/problemset/problem/2285/A) | basic | 28 Dec 2026 | 10:30 am |
