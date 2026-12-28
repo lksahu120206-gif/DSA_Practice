@@ -82,3 +82,4 @@
 | 80 | [Array End Insert](./GeeksForGeeks/Basic/Array%20End%20Insert) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/array-insert-at-end/1) | Basic | 27 Dec 2026 | 02:33 pm |
 | 81 | [Array Insert at Index](./GeeksForGeeks/Basic/Array%20Insert%20at%20Index) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/array-insert-at-index/1) | Basic | 27 Dec 2026 | 02:35 pm |
 | 82 | [2285A - Composite Permutation](./Codeforces/basic/2285A%20-%20Composite%20Permutation) | [Codeforces](https://codeforces.com/problemset/problem/2285/A) | basic | 28 Dec 2026 | 10:30 am |
+| 83 | [2074A - Draw a Square](./Codeforces/basic/2074A%20-%20Draw%20a%20Square) | [Codeforces](https://codeforces.com/problemset/problem/2074/A) | basic | 28 Dec 2026 | 10:30 am |

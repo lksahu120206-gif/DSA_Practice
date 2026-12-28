@@ -1,0 +1,19 @@
+#include<bits/stdc++.h>
+using namespace std;
+int main()
+{
+    int t;
+    cin >> t;
+    while(t--)
+    {
+        double l, r, d, u;
+        cin >> l >> r >> d >> u;
+        double d1 = sqrt(l * l + u * u);
+        double d2 = sqrt(l * l + d * d);
+        double d3 = sqrt(d * d + r * r);
+        double d4 = sqrt(r * r + u * u);
+        
+        if(d1 == d2 && d2 == d3 && d3 == d4 && l + r == d + u) cout<<"YES"<<endl;
+        else cout<<"NO"<<endl;
+    }
+}
