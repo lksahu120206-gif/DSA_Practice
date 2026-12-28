@@ -1,14 +1,14 @@
 {
-  "totalSolved": 87,
+  "totalSolved": 88,
   "currentStreak": 2,
   "maxStreak": 15,
   "lastSyncDate": "2026-12-28",
-  "todayCount": 6,
+  "todayCount": 7,
   "difficultyCounts": {
     "easy": 20,
     "medium": 48,
     "hard": 9,
-    "basic": 10
+    "basic": 11
   },
   "syncedProblems": {
     "GeeksForGeeks_Root_to_Leaf_Paths": true,
@@ -97,7 +97,8 @@
     "Codeforces_1971A_-_My_First_Sorting_Problem": true,
     "Codeforces_1855A_-_Dalton_the_Teacher": true,
     "Codeforces_231A_-_Team": true,
-    "Codeforces_1841A_-_Game_with_Board": true
+    "Codeforces_1841A_-_Game_with_Board": true,
+    "Codeforces_281A_-_Word_Capitalization": true
   },
   "activityHistory": {
     "2026-07-05": 2,
@@ -135,7 +136,7 @@
     "2026-11-22": 1,
     "2026-12-24": 1,
     "2026-12-27": 2,
-    "2026-12-28": 6
+    "2026-12-28": 7
   },
   "todayProblems": [
     "2285A - Composite Permutation",
@@ -143,6 +144,7 @@
     "1971A - My First Sorting Problem",
     "1855A - Dalton the Teacher",
     "231A - Team",
-    "1841A - Game with Board"
+    "1841A - Game with Board",
+    "281A - Word Capitalization"
   ]
 }
