@@ -1,0 +1,7 @@
+n = int(input())
+agreements = 0
+for i in range(n):
+    if sum(map(int, input().split())) > 1:
+        agreements += 1
+    
+print(agreements)

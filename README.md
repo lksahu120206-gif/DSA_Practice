@@ -85,3 +85,4 @@
 | 83 | [2074A - Draw a Square](./Codeforces/basic/2074A%20-%20Draw%20a%20Square) | [Codeforces](https://codeforces.com/problemset/problem/2074/A) | basic | 28 Dec 2026 | 10:30 am |
 | 84 | [1971A - My First Sorting Problem](./Codeforces/basic/1971A%20-%20My%20First%20Sorting%20Problem) | [Codeforces](https://codeforces.com/problemset/problem/1971/A) | basic | 28 Dec 2026 | 10:30 am |
 | 85 | [1855A - Dalton the Teacher](./Codeforces/basic/1855A%20-%20Dalton%20the%20Teacher) | [Codeforces](https://codeforces.com/problemset/problem/1855/A) | basic | 28 Dec 2026 | 10:30 am |
+| 86 | [231A - Team](./Codeforces/basic/231A%20-%20Team) | [Codeforces](https://codeforces.com/problemset/problem/231/A) | basic | 28 Dec 2026 | 10:30 am |
