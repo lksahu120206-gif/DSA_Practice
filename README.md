@@ -88,3 +88,4 @@
 | 86 | [231A - Team](./Codeforces/basic/231A%20-%20Team) | [Codeforces](https://codeforces.com/problemset/problem/231/A) | basic | 28 Dec 2026 | 10:30 am |
 | 87 | [1841A - Game with Board](./Codeforces/basic/1841A%20-%20Game%20with%20Board) | [Codeforces](https://codeforces.com/problemset/problem/1841/A) | basic | 28 Dec 2026 | 10:30 am |
 | 88 | [281A - Word Capitalization](./Codeforces/basic/281A%20-%20Word%20Capitalization) | [Codeforces](https://codeforces.com/problemset/problem/281/A) | basic | 28 Dec 2026 | 10:30 am |
+| 89 | [1466D - 13th Labour of Heracles](./Codeforces/basic/1466D%20-%2013th%20Labour%20of%20Heracles) | [Codeforces](https://codeforces.com/problemset/problem/1466/D) | basic | 28 Dec 2026 | 10:30 am |

@@ -1,14 +1,14 @@
 {
-  "totalSolved": 88,
+  "totalSolved": 89,
   "currentStreak": 2,
   "maxStreak": 15,
   "lastSyncDate": "2026-12-28",
-  "todayCount": 7,
+  "todayCount": 8,
   "difficultyCounts": {
     "easy": 20,
     "medium": 48,
     "hard": 9,
-    "basic": 11
+    "basic": 12
   },
   "syncedProblems": {
     "GeeksForGeeks_Root_to_Leaf_Paths": true,
@@ -98,7 +98,8 @@
     "Codeforces_1855A_-_Dalton_the_Teacher": true,
     "Codeforces_231A_-_Team": true,
     "Codeforces_1841A_-_Game_with_Board": true,
-    "Codeforces_281A_-_Word_Capitalization": true
+    "Codeforces_281A_-_Word_Capitalization": true,
+    "Codeforces_1466D_-_13th_Labour_of_Heracles": true
   },
   "activityHistory": {
     "2026-07-05": 2,
@@ -136,7 +137,7 @@
     "2026-11-22": 1,
     "2026-12-24": 1,
     "2026-12-27": 2,
-    "2026-12-28": 7
+    "2026-12-28": 8
   },
   "todayProblems": [
     "2285A - Composite Permutation",
@@ -145,6 +146,7 @@
     "1855A - Dalton the Teacher",
     "231A - Team",
     "1841A - Game with Board",
-    "281A - Word Capitalization"
+    "281A - Word Capitalization",
+    "1466D - 13th Labour of Heracles"
   ]
 }

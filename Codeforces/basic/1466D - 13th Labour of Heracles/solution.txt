@@ -1,0 +1,54 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+#define ll long long
+#define pii pair<int, int>
+#define pll pair<ll, ll>
+#define vi vector<int>
+#define vll vector<ll>
+#define yes cout << "YES\n"
+#define no cout << "NO\n"
+
+void solve() {
+    ll n;
+    cin >> n;
+    vector<pair<ll,pll>> a(n); // weight , degree , degree used
+    for(int i=0;i<n;i++) {cin >> a[i].first; a[i].second={0,0};}
+
+    for(int i=0;i<n-1;i++){
+        ll u,v;
+        cin >> u >> v;
+        u--,v--;
+        a[u].second.first++;
+        a[v].second.first++;
+    }
+
+    sort(a.rbegin(),a.rend());
+
+    ll sum=0;
+    for(ll i=0;i<n;i++) {
+        sum += a[i].first;
+        a[i].second.second++;
+    }
+    ll j=0;
+
+    for(ll i=0;i<n-1;i++){
+        cout << sum << " ";
+        while(j<n && a[j].second.first == a[j].second.second) j++;
+        if(j<n) {sum+=a[j].first;a[j].second.second++;}
+    }
+
+    cout << endl;
+}
+
+int main() {
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
+    
+    ll t = 1;
+    cin >> t;
+    while(t--) {
+        solve();
+    }
+    return 0;
+}
