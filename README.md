@@ -86,3 +86,4 @@
 | 84 | [1971A - My First Sorting Problem](./Codeforces/basic/1971A%20-%20My%20First%20Sorting%20Problem) | [Codeforces](https://codeforces.com/problemset/problem/1971/A) | basic | 28 Dec 2026 | 10:30 am |
 | 85 | [1855A - Dalton the Teacher](./Codeforces/basic/1855A%20-%20Dalton%20the%20Teacher) | [Codeforces](https://codeforces.com/problemset/problem/1855/A) | basic | 28 Dec 2026 | 10:30 am |
 | 86 | [231A - Team](./Codeforces/basic/231A%20-%20Team) | [Codeforces](https://codeforces.com/problemset/problem/231/A) | basic | 28 Dec 2026 | 10:30 am |
+| 87 | [1841A - Game with Board](./Codeforces/basic/1841A%20-%20Game%20with%20Board) | [Codeforces](https://codeforces.com/problemset/problem/1841/A) | basic | 28 Dec 2026 | 10:30 am |
