@@ -1,11 +1,11 @@
 {
-  "totalSolved": 89,
-  "currentStreak": 2,
+  "totalSolved": 90,
+  "currentStreak": 3,
   "maxStreak": 15,
-  "lastSyncDate": "2026-12-28",
-  "todayCount": 8,
+  "lastSyncDate": "2026-12-29",
+  "todayCount": 1,
   "difficultyCounts": {
-    "easy": 20,
+    "easy": 21,
     "medium": 48,
     "hard": 9,
     "basic": 12
@@ -99,7 +99,8 @@
     "Codeforces_231A_-_Team": true,
     "Codeforces_1841A_-_Game_with_Board": true,
     "Codeforces_281A_-_Word_Capitalization": true,
-    "Codeforces_1466D_-_13th_Labour_of_Heracles": true
+    "Codeforces_1466D_-_13th_Labour_of_Heracles": true,
+    "LeetCode_Perfect_Number": true
   },
   "activityHistory": {
     "2026-07-05": 2,
@@ -137,16 +138,10 @@
     "2026-11-22": 1,
     "2026-12-24": 1,
     "2026-12-27": 2,
-    "2026-12-28": 8
+    "2026-12-28": 8,
+    "2026-12-29": 1
   },
   "todayProblems": [
-    "2285A - Composite Permutation",
-    "2074A - Draw a Square",
-    "1971A - My First Sorting Problem",
-    "1855A - Dalton the Teacher",
-    "231A - Team",
-    "1841A - Game with Board",
-    "281A - Word Capitalization",
-    "1466D - 13th Labour of Heracles"
+    "Perfect Number"
   ]
 }
