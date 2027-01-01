@@ -1,12 +1,12 @@
 {
-  "totalSolved": 91,
-  "currentStreak": 3,
+  "totalSolved": 92,
+  "currentStreak": 1,
   "maxStreak": 15,
-  "lastSyncDate": "2026-12-29",
-  "todayCount": 2,
+  "lastSyncDate": "2027-01-01",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 21,
-    "medium": 49,
+    "medium": 50,
     "hard": 9,
     "basic": 12
   },
@@ -101,7 +101,8 @@
     "Codeforces_281A_-_Word_Capitalization": true,
     "Codeforces_1466D_-_13th_Labour_of_Heracles": true,
     "LeetCode_Perfect_Number": true,
-    "LeetCode_Count_Primes": true
+    "LeetCode_Count_Primes": true,
+    "GeeksForGeeks_Kadane's_Algorithm": true
   },
   "activityHistory": {
     "2026-07-05": 2,
@@ -140,10 +141,10 @@
     "2026-12-24": 1,
     "2026-12-27": 2,
     "2026-12-28": 8,
-    "2026-12-29": 2
+    "2026-12-29": 2,
+    "2027-01-01": 1
   },
   "todayProblems": [
-    "Perfect Number",
-    "Count Primes"
+    "Kadane's Algorithm"
   ]
 }

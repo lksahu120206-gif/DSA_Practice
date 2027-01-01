@@ -91,3 +91,4 @@
 | 89 | [1466D - 13th Labour of Heracles](./Codeforces/basic/1466D%20-%2013th%20Labour%20of%20Heracles) | [Codeforces](https://codeforces.com/problemset/problem/1466/D) | basic | 28 Dec 2026 | 10:30 am |
 | 90 | [Perfect Number](./LeetCode/Easy/Perfect%20Number) | [LeetCode](https://leetcode.com/problems/perfect-number/) | Easy | 29 Dec 2026 | 11:12 am |
 | 91 | [Count Primes](./LeetCode/Medium/Count%20Primes) | [LeetCode](https://leetcode.com/problems/count-primes/) | Medium | 29 Dec 2026 | 11:24 am |
+| 92 | [Kadane's Algorithm](./GeeksForGeeks/Medium/Kadane's%20Algorithm) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/kadanes-algorithm-1587115620/1) | Medium | 01 Jan 2027 | 08:50 pm |
