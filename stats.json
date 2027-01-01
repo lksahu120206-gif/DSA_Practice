@@ -1,12 +1,12 @@
 {
-  "totalSolved": 93,
+  "totalSolved": 94,
   "currentStreak": 1,
   "maxStreak": 15,
   "lastSyncDate": "2027-01-01",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 21,
-    "medium": 51,
+    "medium": 52,
     "hard": 9,
     "basic": 12
   },
@@ -103,7 +103,8 @@
     "LeetCode_Perfect_Number": true,
     "LeetCode_Count_Primes": true,
     "GeeksForGeeks_Kadane's_Algorithm": true,
-    "GeeksForGeeks_Majority_Element_-_More_Than_n/3": true
+    "GeeksForGeeks_Majority_Element_-_More_Than_n/3": true,
+    "GeeksForGeeks_Maximum_Product_Subarray": true
   },
   "activityHistory": {
     "2026-07-05": 2,
@@ -143,10 +144,11 @@
     "2026-12-27": 2,
     "2026-12-28": 8,
     "2026-12-29": 2,
-    "2027-01-01": 2
+    "2027-01-01": 3
   },
   "todayProblems": [
     "Kadane's Algorithm",
-    "Majority Element - More Than n/3"
+    "Majority Element - More Than n/3",
+    "Maximum Product Subarray"
   ]
 }

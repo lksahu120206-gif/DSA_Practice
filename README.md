@@ -93,3 +93,4 @@
 | 91 | [Count Primes](./LeetCode/Medium/Count%20Primes) | [LeetCode](https://leetcode.com/problems/count-primes/) | Medium | 29 Dec 2026 | 11:24 am |
 | 92 | [Kadane's Algorithm](./GeeksForGeeks/Medium/Kadane's%20Algorithm) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/kadanes-algorithm-1587115620/1) | Medium | 01 Jan 2027 | 08:50 pm |
 | 93 | [Majority Element - More Than n/3](./GeeksForGeeks/Medium/Majority%20Element%20-%20More%20Than%20n/3) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/majority-vote/1) | Medium | 01 Jan 2027 | 09:03 pm |
+| 94 | [Maximum Product Subarray](./GeeksForGeeks/Medium/Maximum%20Product%20Subarray) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/maximum-product-subarray3604/1) | Medium | 01 Jan 2027 | 09:32 pm |
